@@ -33,3 +33,12 @@ body {
   color: var(--foreground);
   font-family: var(--font-gabarito), Arial, Helvetica, sans-serif;
 }
+
+/* BTCG brand palette */
+
+@theme {
+  --color-btcg-brown: #36231d;
+  --color-btcg-card: #d9d9d9;
+  --color-btcg-placeholder: #786664;
+  --color-btcg-muted: #6b5a56;
+}
