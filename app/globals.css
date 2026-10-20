@@ -2,25 +2,34 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #000000;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+
+  /* BTCG brand colors, taken from the Figma design */
+  --color-btcg-red: #720e0e;
+  --color-btcg-brown: #39231d;
+  --color-btcg-ink: #2f1717;
+  --color-btcg-ink-light: #3f1414;
+  --color-btcg-sand: #e8dfdb;
+  --color-btcg-card: #d9d9d9;
+  --color-btcg-mauve: #7a6560;
+
+  /* Gabarito is the main font; Plus Jakarta Sans and DM Sans are accents */
+  --font-sans: var(--font-gabarito);
+  --font-jakarta: var(--font-plus-jakarta-sans);
+  --font-logo: var(--font-dm-sans);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-gabarito), Arial, Helvetica, sans-serif;
 }
