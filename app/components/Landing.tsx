@@ -24,7 +24,11 @@ export default function Landing() {
           className="absolute inset-0 bg-[linear-gradient(180deg,rgba(183,39,41,0)_44.231%,#720e0e_96.635%)]"
         />
 
-        <div className="absolute inset-x-0 bottom-3 flex items-start justify-center px-4 lg:bottom-[22px]">
+        {/*
+          The bear image has empty space on its left (about 18% of its width), which made
+          the pair look off-center. Shifting left by half of that evens out the two sides.
+        */}
+        <div className="absolute inset-x-0 bottom-3 flex -translate-x-[14px] items-start justify-center px-4 md:-translate-x-[28px] lg:bottom-[22px] lg:-translate-x-[39px]">
           {/* The logo is stretched wider than the source image, as in the design */}
           <Image
             src="/images/btcg-bear.png"
