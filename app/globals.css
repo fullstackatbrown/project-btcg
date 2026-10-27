@@ -41,4 +41,7 @@ body {
   --color-btcg-card: #d9d9d9;
   --color-btcg-placeholder: #786664;
   --color-btcg-muted: #6b5a56;
+  --color-btcg-surface: #eeedeb;
+  --color-btcg-image: #b7b7b7;
+  --color-btcg-accent: #9e2d27;
 }
