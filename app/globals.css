@@ -2,20 +2,12 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
-  --u: clamp(0.6px, 100vw / 1440, 1px);
+  --foreground: #000000;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-display: var(--font-dm-sans);
-  --font-mono: var(--font-geist-mono);
-  --spacing: var(--u);
-  --text-logo: calc(45 * var(--u));
-  --text-logo--line-height: calc(59 * var(--u));
-  --text-nav: calc(25 * var(--u));
-  --text-nav--line-height: calc(30 * var(--u));
 
   /* BTCG brand colors, taken from the Figma design */
   --color-btcg-red: #720e0e;
