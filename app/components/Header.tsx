@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 
 const navLinks = [
@@ -11,23 +10,15 @@ const navLinks = [
 
 export default function Header() {
   return (
-    <header className="sticky top-0 z-50 w-full bg-white font-sans">
-      <div className="flex min-h-104 flex-wrap items-center justify-between pr-94 pl-85">
-        <Link href="/" className="flex items-center">
-          <span className="w-155 bg-linear-to-b from-[#2F1717] to-[#3F1414] bg-clip-text font-display text-logo font-bold text-transparent">
+    <header className="w-full bg-white font-sans">
+      <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-y-4 px-6 py-6 sm:px-12 lg:px-24">
+        <Link href="/" className="flex items-center gap-6 sm:gap-10">
+          <span className="text-4xl font-bold tracking-tight text-[#2b1717] sm:text-5xl">
             BTCG
           </span>
-          <Image
-            src="/bear-mark.png"
-            alt=""
-            width={1254}
-            height={772}
-            priority
-            className="-ml-24 h-64 w-104"
-          />
         </Link>
         <nav aria-label="Main">
-          <ul className="flex w-371 items-center justify-between text-nav font-medium text-black">
+          <ul className="flex items-center gap-6 text-xl font-medium text-black sm:gap-10 sm:text-3xl">
             {navLinks.map(({ href, label }) => (
               <li key={href}>
                 <Link href={href} className="transition-colors hover:text-[#a11d12]">
