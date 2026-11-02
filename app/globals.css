@@ -38,6 +38,8 @@ body {
   --color-btcg-placeholder: #786664;
   --color-btcg-muted: #6b5a56;
   --color-btcg-surface: #eeedeb;
-  --color-btcg-image: #b7b7b7;
+  --color-btcg-image: #e3e3e3;
+  --color-btcg-page: #ece7e4;
+  --color-btcg-year: #981e13;
   --color-btcg-accent: #9e2d27;
 }
