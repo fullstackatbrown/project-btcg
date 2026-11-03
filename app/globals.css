@@ -34,7 +34,6 @@ body {
 
 @theme {
   --color-btcg-brown: #36231d;
-  --color-btcg-card: #d9d9d9;
   --color-btcg-placeholder: #786664;
   --color-btcg-muted: #6b5a56;
   --color-btcg-surface: #eeedeb;
@@ -42,4 +41,8 @@ body {
   --color-btcg-page: #ece7e4;
   --color-btcg-year: #981e13;
   --color-btcg-accent: #9e2d27;
+  --color-btcg-crimson: #b7261f;
+  --color-btcg-subtle: #776661;
+  --color-btcg-body: #3d3331;
+  --color-btcg-cream: #f5f1ee;
 }
