@@ -9,25 +9,25 @@ export default function ClientCard({ client }: ClientCardProps) {
   const { name, year, description, image } = client;
 
   return (
-    <article className="h-full rounded-2xl bg-btcg-surface p-6 lg:p-13 lg:pb-24">
-      <div className="relative aspect-[440/290] w-full overflow-hidden bg-btcg-image">
+    <article className="h-full rounded-xl bg-white p-6 lg:p-13 lg:pb-[83px]">
+      <div className="relative aspect-[420/294] w-full overflow-hidden lg:max-w-[420px] rounded-sm bg-btcg-image">
         {image && (
           <Image
             src={image}
             alt=""
             fill
-            sizes="(min-width: 1024px) 440px, 100vw"
+            sizes="(min-width: 1024px) 420px, 100vw"
             className="object-cover"
           />
         )}
       </div>
-      <h2 className="mt-6 text-2xl font-bold wrap-break-word text-black lg:mt-[52px] lg:text-[40px] lg:leading-tight">
+      <h2 className="mt-6 text-2xl font-bold wrap-break-word text-btcg-brown lg:mt-[52px] lg:text-[40px] lg:leading-tight">
         {name}
       </h2>
-      <p className="mt-2 text-lg text-black lg:mt-3 lg:text-[30px] lg:leading-10">
+      <p className="mt-2 text-lg text-btcg-year lg:mt-[19px] lg:text-[30px] lg:leading-10">
         {year}
       </p>
-      <p className="text-lg wrap-break-word text-black lg:text-[30px] lg:leading-10">
+      <p className="mt-1 text-lg wrap-break-word text-black lg:mt-[9px] lg:text-[30px] lg:leading-10">
         {description}
       </p>
     </article>
