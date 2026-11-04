@@ -2,17 +2,24 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
-  --u: clamp(0.6px, 100vw / 1440, 1px);
+  --foreground: #000000;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+
+  --color-btcg-red: #720e0e;
+  --color-btcg-brown: #39231d;
+  --color-btcg-ink: #2f1717;
+  --color-btcg-ink-light: #3f1414;
+  --color-btcg-sand: #e8dfdb;
+  --color-btcg-card: #d9d9d9;
+  --color-btcg-mauve: #7a6560;
+
   --font-sans: var(--font-gabarito);
   --font-display: var(--font-dm-sans);
   --font-mono: var(--font-geist-mono);
-  --font-jakarta: var(--font-plus-jakarta);
   --spacing: var(--u);
   --text-logo: calc(45 * var(--u));
   --text-logo--line-height: calc(59 * var(--u));
@@ -37,17 +44,28 @@
   --text-contact-link--line-height: calc(28 * var(--u));
   --text-contact-arrow: calc(22 * var(--u));
   --text-contact-arrow--line-height: calc(28 * var(--u));
+  --font-jakarta: var(--font-plus-jakarta-sans);
+  --font-logo: var(--font-dm-sans);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  font-family: var(--font-gabarito), Arial, Helvetica, sans-serif;
+}
+
+@theme {
+  --color-btcg-brown: #36231d;
+  --color-btcg-card: #d9d9d9;
+  --color-btcg-placeholder: #786664;
+  --color-btcg-muted: #6b5a56;
+  --color-btcg-surface: #eeedeb;
+  --color-btcg-image: #e3e3e3;
+  --color-btcg-page: #ece7e4;
+  --color-btcg-year: #981e13;
+  --color-btcg-accent: #9e2d27;
 }
