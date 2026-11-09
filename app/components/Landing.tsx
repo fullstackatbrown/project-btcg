@@ -56,8 +56,8 @@ export default function Landing() {
           </p>
           <div className="mt-4 flex justify-end lg:-mt-[14px]">
             <Link
-              href="/team"
-              className="text-lg leading-[60px] text-btcg-ink underline decoration-from-font underline-offset-auto hover:text-btcg-red lg:text-2xl"
+              href="/contact"
+              className="text-2xl leading-[60px] text-btcg-ink underline decoration-from-font underline-offset-auto hover:text-btcg-red"
             >
               learn more &gt;
             </Link>
