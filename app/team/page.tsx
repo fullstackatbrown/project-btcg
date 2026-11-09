@@ -1,13 +1,8 @@
 import type { Metadata } from "next";
-import { Plus_Jakarta_Sans } from "next/font/google";
 import GroupPhoto from "../components/team/GroupPhoto";
 import { groupPhoto, teamSections } from "../components/team/members";
 import TeamHero from "../components/team/TeamHero";
 import TeamSection from "../components/team/TeamSection";
-
-const plusJakartaSans = Plus_Jakarta_Sans({
-  subsets: ["latin"],
-});
 
 export const metadata: Metadata = {
   title: "Our Team | Brown Technology Consulting Group",
@@ -17,9 +12,7 @@ export const metadata: Metadata = {
 
 export default function TeamPage() {
   return (
-    <main
-      className={`${plusJakartaSans.className} flex-1 bg-white pb-20 text-black`}
-    >
+    <main className="flex-1 bg-btcg-page pb-20 text-black">
       <TeamHero />
       <div className="mx-auto max-w-[1260px] px-6">
         <div className="mt-12 lg:mt-20">

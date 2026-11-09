@@ -9,7 +9,6 @@
   --color-background: var(--background);
   --color-foreground: var(--foreground);
 
-  /* BTCG brand colors, taken from the Figma design */
   --color-btcg-red: #720e0e;
   --color-btcg-brown: #39231d;
   --color-btcg-ink: #2f1717;
@@ -18,7 +17,6 @@
   --color-btcg-card: #d9d9d9;
   --color-btcg-mauve: #7a6560;
 
-  /* Gabarito is the main font; Plus Jakarta Sans and DM Sans are accents */
   --font-sans: var(--font-gabarito);
   --font-jakarta: var(--font-plus-jakarta-sans);
   --font-logo: var(--font-dm-sans);
@@ -34,11 +32,17 @@ body {
   font-family: var(--font-gabarito), Arial, Helvetica, sans-serif;
 }
 
-/* BTCG brand palette */
-
 @theme {
   --color-btcg-brown: #36231d;
-  --color-btcg-card: #d9d9d9;
   --color-btcg-placeholder: #786664;
   --color-btcg-muted: #6b5a56;
+  --color-btcg-surface: #eeedeb;
+  --color-btcg-image: #e3e3e3;
+  --color-btcg-page: #ece7e4;
+  --color-btcg-year: #981e13;
+  --color-btcg-accent: #9e2d27;
+  --color-btcg-crimson: #b7261f;
+  --color-btcg-subtle: #776661;
+  --color-btcg-body: #3d3331;
+  --color-btcg-cream: #f5f1ee;
 }
