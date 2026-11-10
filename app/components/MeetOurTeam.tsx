@@ -33,7 +33,7 @@ export default function MeetOurTeam() {
                         <div aria-hidden className="h-[6px] flex-1 bg-btcg-red" />
                     </div>
 
-                    <p className="mt-5 max-w-[760px] font-jakarta text-base leading-7 text-white lg:text-lg">
+                    <p className="mt-5 text-lg leading-7 text-white lg:text-[32px] lg:leading-10">
                         BTCG fosters a collaborative community of like-minded yet diverse peers who share a
                         passion for using technology to drive meaningful impact.
                     </p>
@@ -41,7 +41,7 @@ export default function MeetOurTeam() {
                     <div className="mt-6 flex justify-end">
                         <Link
                             href="/team"
-                            className="text-sm text-white underline underline-offset-4 hover:text-btcg-sand"
+                            className="text-2xl leading-[60px] text-white underline underline-offset-4 hover:text-btcg-sand"
                         >
                             learn more &gt;
                         </Link>

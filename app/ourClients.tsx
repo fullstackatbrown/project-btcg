@@ -34,7 +34,7 @@ export default function OurClients() {
           <div aria-hidden className="h-[6px] flex-1 bg-btcg-red" />
         </div>
 
-        <p className="mt-6 max-w-[1200px] font-jakarta text-base leading-7 text-black lg:text-xl lg:leading-8">
+        <p className="mt-6 text-lg leading-7 text-black lg:text-[32px] lg:leading-10">
           We have partnered with a diverse range of clients, delivering impactful solutions across
           marketing strategy, industry analysis, business planning, social media guidance, company
           scaling, primary and secondary research, and more. Explore our past clients below, or
@@ -45,7 +45,7 @@ export default function OurClients() {
         <div className="mt-2 flex justify-end">
           <Link
             href="/clients"
-            className="text-sm text-black underline underline-offset-4 hover:text-btcg-red"
+            className="text-2xl leading-[60px] text-black underline underline-offset-4 hover:text-btcg-red"
           >
             learn more &gt;
           </Link>
