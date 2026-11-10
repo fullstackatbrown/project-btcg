@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import GroupPhoto from "../components/team/GroupPhoto";
-import { groupPhoto, teamSections } from "../components/team/members";
+import { groupPhoto } from "../components/team/members";
+import { getTeamSections } from "@/lib/cosmic";
 import TeamHero from "../components/team/TeamHero";
 import TeamSection from "../components/team/TeamSection";
 
@@ -10,7 +11,8 @@ export const metadata: Metadata = {
     "Meet the students behind Brown Technology Consulting Group (BTCG).",
 };
 
-export default function TeamPage() {
+export default async function TeamPage() {
+  const teamSections = await getTeamSections();
   return (
     <main className="flex-1 bg-btcg-page pb-20 text-black">
       <TeamHero />
