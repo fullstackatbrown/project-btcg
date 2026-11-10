@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import ClientCard from "../components/clients/ClientCard";
-import { clients, stats } from "../components/clients/clients";
+import { stats } from "../components/clients/clients";
 import ClientsHero from "../components/clients/ClientsHero";
+import { getClients } from "@/lib/cosmic";
 
 export const metadata: Metadata = {
   title: "Our Clients | Brown Technology Consulting Group",
@@ -9,7 +10,8 @@ export const metadata: Metadata = {
     "The organizations Brown Technology Consulting Group (BTCG) has partnered with.",
 };
 
-export default function ClientsPage() {
+export default async function ClientsPage() {
+  const clients = await getClients();
   return (
     <main className="flex-1 bg-btcg-page pb-20 text-black lg:pb-[108px]">
       <ClientsHero stats={stats} />

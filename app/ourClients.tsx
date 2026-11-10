@@ -1,26 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
+import { getClients } from "@/lib/cosmic";
 
-export type Client = {
-  name: string;
-  logo?: string; // path in /public, e.g. "/clients/acme.png"
-  url?: string;
-};
-
-// Shared list: reuse this on the full /clients page so both stay in sync.
-// Replace these placeholders with your real clients.
-export const clients: Client[] = [
-  { name: "Client Name" },
-  { name: "Client Name" },
-  { name: "Client Name" },
-  { name: "Client Name" },
-  { name: "Client Name" },
-  { name: "Client Name" },
-  { name: "Client Name" },
-  { name: "Client Name" },
-];
-
-export default function OurClients() {
+export default async function OurClients() {
+  const clients = await getClients();
   return (
     <section className="w-full bg-white px-6 py-14 lg:px-24 lg:py-20">
       <div className="mx-auto max-w-[1260px]">
