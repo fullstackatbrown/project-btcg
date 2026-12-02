@@ -27,7 +27,7 @@ export async function getClients(): Promise<Client[]> {
       year: o.metadata?.year ? Number(o.metadata.year) : undefined,
       description: o.metadata?.description,
       image: o.metadata?.image?.imgix_url,
-      logo: o.metadata?.logo?.imgix_url,
+      logo: o.metadata?.client_logo?.imgix_url,
       url: o.metadata?.url,
     }));
   } catch {
