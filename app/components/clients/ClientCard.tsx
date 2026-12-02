@@ -27,7 +27,7 @@ export default function ClientCard({ client }: ClientCardProps) {
       <p className="mt-2 text-lg text-btcg-year lg:mt-[19px] lg:text-[30px] lg:leading-10">
         {year}
       </p>
-      <p className="mt-1 text-lg wrap-break-word text-black lg:mt-[9px] lg:text-[30px] lg:leading-10">
+      <p className="mt-1 max-w-[420px] text-base wrap-break-word text-black lg:mt-[9px] lg:text-lg lg:leading-7">
         {description}
       </p>
     </article>
