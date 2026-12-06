@@ -11,6 +11,7 @@ const nextConfig: NextConfig = {
 
     remotePatterns: [
       { protocol: "https", hostname: "imgix.cosmicjs.com" },
+      { protocol: "https", hostname: "cdn.cosmicjs.com" },
     ],
   },
 };

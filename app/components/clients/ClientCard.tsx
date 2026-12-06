@@ -6,18 +6,21 @@ type ClientCardProps = {
 };
 
 export default function ClientCard({ client }: ClientCardProps) {
-  const { name, year, description, image } = client;
+  const { name, year, semester, description, image, logo } = client;
+
+  const picture = image ?? logo;
+  const when = [semester, year].filter(Boolean).join(" ");
 
   return (
     <article className="h-full rounded-xl bg-white p-6 lg:p-13 lg:pb-[83px]">
       <div className="relative aspect-[420/294] w-full overflow-hidden lg:max-w-[420px] rounded-sm bg-btcg-image">
-        {image && (
+        {picture && (
           <Image
-            src={image}
-            alt=""
+            src={picture}
+            alt={name}
             fill
             sizes="(min-width: 1024px) 420px, 100vw"
-            className="object-cover"
+            className="object-contain p-6"
           />
         )}
       </div>
@@ -25,7 +28,7 @@ export default function ClientCard({ client }: ClientCardProps) {
         {name}
       </h2>
       <p className="mt-2 text-lg text-btcg-year lg:mt-[19px] lg:text-[30px] lg:leading-10">
-        {year}
+        {when}
       </p>
       <p className="mt-1 text-lg wrap-break-word text-black lg:mt-[9px] lg:text-[30px] lg:leading-10">
         {description}
