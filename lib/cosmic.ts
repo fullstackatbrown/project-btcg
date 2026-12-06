@@ -50,7 +50,7 @@ export type TeamSection = {
 };
 
 // Sections show in this order; any new section added in Cosmic goes after these
-const SECTION_ORDER = ["Executive Board"];
+const SECTION_ORDER = ["Executive Board", "Project Leaders", "Consultants"];
 
 export async function getTeamSections(): Promise<TeamSection[]> {
   try {
@@ -66,7 +66,7 @@ export async function getTeamSections(): Promise<TeamSection[]> {
       const title = o.metadata?.section?.value ?? o.metadata?.section ?? "Members";
       if (!sections.has(title)) sections.set(title, []);
       sections.get(title)!.push({
-        name: o.title,
+        name: o.metadata?.full_name || o.title,
         role: o.metadata?.role ?? "",
         classYear: o.metadata?.class_year ? Number(o.metadata.class_year) : undefined,
         photo: o.metadata?.photo?.imgix_url,
