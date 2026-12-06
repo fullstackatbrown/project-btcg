@@ -78,4 +78,29 @@ export async function getTeamSections(): Promise<TeamSection[]> {
   } catch {
     return [];
   }
+
+
+
+}
+
+export type Destination = {
+  name: string;
+  logo?: string;
+};
+
+export async function getDestinations(): Promise<Destination[]> {
+  try {
+    const { objects } = await cosmic.objects
+      .find({ type: "companies" })
+      .props("title,metadata")
+      .sort("order")
+      .depth(1);
+
+    return objects.map((o: any) => ({
+      name: o.metadata?.company_name || o.title,
+      logo: o.metadata?.logo?.imgix_url, // change "logo" if the Logo field's key is different
+    }));
+  } catch {
+    return [];
+  }
 }

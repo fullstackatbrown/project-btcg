@@ -4,7 +4,7 @@ import { getClients } from "@/lib/cosmic";
 
 export default async function OurClients() {
   //following figma spec
-  const clients = (await getClients()).slice(0, 8);
+  const clients = (await getClients()).slice(0, 6);
   return (
     <section className="w-full bg-white px-6 py-14 lg:pt-[172px] lg:pb-[136px]">
       <div className="mx-auto max-w-[1240px]">
