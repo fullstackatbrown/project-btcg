@@ -18,8 +18,7 @@ export default function MeetOurTeam() {
                     fill
                     sizes="100vw"
                     quality={90}
-                    className="object-cover object-top"
-                />
+                    className="object-cover object-[50%_30%]" />
             </div>
 
             <div className="bg-btcg-brown px-6 py-10 lg:px-24 lg:py-14">

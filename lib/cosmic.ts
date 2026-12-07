@@ -129,9 +129,10 @@ export async function getDestinations(): Promise<Destination[]> {
 
     return objects.map((o: any) => ({
       name: o.metadata?.company_name || o.title,
-      logo: o.metadata?.logo?.imgix_url, // change "logo" if the Logo field's key is different
+      logo: o.metadata?.logo?.imgix_url,
     }));
-  } catch {
+  } catch (e) {
+    console.error("getDestinations failed:", e);
     return [];
   }
 }

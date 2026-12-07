@@ -2,7 +2,7 @@ import Image from "next/image";
 import { getDestinations } from "@/lib/cosmic";
 
 export default async function WhereWeGo() {
-    const destinations = await getDestinations();
+    const destinations = (await getDestinations()).filter((d) => d.logo);
 
     return (
         <section className="w-full bg-btcg-brown px-6 py-14 lg:px-24 lg:py-16">
@@ -24,19 +24,13 @@ export default async function WhereWeGo() {
                                 key={place.name}
                                 className="relative flex h-32 items-center justify-center rounded-md bg-btcg-sand lg:h-48"
                             >
-                                {place.logo ? (
-                                    <Image
-                                        src={place.logo}
-                                        alt={place.name}
-                                        fill
-                                        sizes="(min-width: 1024px) 25vw, 50vw"
-                                        className="object-contain p-4"
-                                    />
-                                ) : (
-                                    <span className="px-2 text-center text-sm font-medium text-btcg-mauve">
-                                        {place.name}
-                                    </span>
-                                )}
+                                <Image
+                                    src={place.logo!}
+                                    alt={place.name}
+                                    fill
+                                    sizes="(min-width: 1024px) 25vw, 50vw"
+                                    className="object-contain p-4"
+                                />
                             </li>
                         ))}
                     </ul>
