@@ -12,9 +12,10 @@ export default function ClientsHero({ stats }: ClientsHeroProps) {
           Our Clients
         </h1>
         <p className="mt-6 max-w-[720px] text-lg leading-relaxed sm:text-xl lg:mt-8 lg:text-[32px] lg:leading-10">
-          We are proud to have partnered with xyz that are xyz! We range from
-          offering services to xyz and xyz and the result of our collaborations
-          show in projects that are xyz.
+          We are proud to have partnered with startups and organizations across AI, healthcare,
+          consumer products, and the nonprofit world. Our work ranges from go-to-market strategy
+          and market research to building custom tools, and it shows in launches, new markets,
+          and growth for the teams we work with.
         </p>
         <ul
           role="list"
