@@ -8,6 +8,11 @@ const nextConfig: NextConfig = {
     formats: ["image/avif", "image/webp"],
     // 75 is the default; 90 is used for large photos like the home page hero
     qualities: [75, 90],
+
+    remotePatterns: [
+      { protocol: "https", hostname: "imgix.cosmicjs.com" },
+      { protocol: "https", hostname: "cdn.cosmicjs.com" },
+    ],
   },
 };
 
