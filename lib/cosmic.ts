@@ -16,6 +16,33 @@ export type Client = {
   url?: string;
 };
 
+// The shape of the Cosmic objects we read (only the fields we use)
+type CosmicImage = { imgix_url?: string };
+
+type CosmicClient = {
+  title: string;
+  metadata?: {
+    year?: number | string;
+    semester?: string;
+    description?: string;
+    image?: CosmicImage;
+    client_logo?: CosmicImage;
+    url?: string;
+  };
+};
+
+type CosmicMember = {
+  title: string;
+  metadata?: {
+    section?: string | { value?: string };
+    role?: string;
+    class_year?: number | string;
+    photo?: CosmicImage;
+    bio?: string;
+    email?: string;
+  };
+};
+
 export async function getClients(): Promise<Client[]> {
   try {
     const { objects } = await cosmic.objects
@@ -24,7 +51,7 @@ export async function getClients(): Promise<Client[]> {
       .sort("order")
       .depth(1);
 
-    return objects.map((o: any) => ({
+    return (objects as CosmicClient[]).map((o) => ({
       name: o.title,
       year: o.metadata?.year ? Number(o.metadata.year) : undefined,
       semester: o.metadata?.semester || undefined,
@@ -64,9 +91,10 @@ export async function getTeamSections(): Promise<TeamSection[]> {
       .depth(1);
 
     const sections = new Map<string, Member[]>(SECTION_ORDER.map((title) => [title, []]));
-    for (const o of objects as any[]) {
+    for (const o of objects as CosmicMember[]) {
       // A dropdown field returns its value as "section.value"
-      const title = o.metadata?.section?.value ?? o.metadata?.section ?? "Members";
+      const section = o.metadata?.section;
+      const title = (typeof section === "string" ? section : section?.value) ?? "Members";
       if (!sections.has(title)) sections.set(title, []);
       sections.get(title)!.push({
         name: o.title,

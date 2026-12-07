@@ -14,7 +14,7 @@ export default function ClientCard({ client }: ClientCardProps) {
   return (
     <article className="h-full rounded-xl bg-white p-6 lg:p-13 lg:pb-[83px]">
       <div className="relative aspect-[420/294] w-full overflow-hidden lg:max-w-[420px] rounded-sm bg-btcg-image">
-        {picture && (
+        {picture ? (
           <Image
             src={picture}
             alt={name}
@@ -22,6 +22,11 @@ export default function ClientCard({ client }: ClientCardProps) {
             sizes="(min-width: 1024px) 420px, 100vw"
             className="object-contain p-6"
           />
+        ) : (
+          // No logo yet: show the name so the box isn't blank
+          <span className="absolute inset-0 flex items-center justify-center p-6 text-center text-3xl font-semibold text-btcg-brown lg:text-5xl">
+            {name}
+          </span>
         )}
       </div>
       <h2 className="mt-6 text-2xl font-bold wrap-break-word text-btcg-brown lg:mt-[52px] lg:text-[40px] lg:leading-tight">
