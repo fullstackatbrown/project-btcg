@@ -28,6 +28,7 @@ export default async function WhereWeGo() {
                                     src={place.logo!}
                                     alt={place.name}
                                     fill
+                                    unoptimized
                                     sizes="(min-width: 1024px) 25vw, 50vw"
                                     className="object-contain p-4"
                                 />

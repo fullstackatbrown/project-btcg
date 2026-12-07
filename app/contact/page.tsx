@@ -6,9 +6,9 @@ export const metadata: Metadata = {
 
 const contactLinks = [
   {
-    href: "mailto:hello@example.com",
+    href: "mailto:btcg@brown.edu",
     label: "Email us",
-    value: "hello@example.com",
+    value: "btcg@brown.edu",
     icon: (
       <>
         <rect x="2" y="4.5" width="20" height="15" rx="3" />

@@ -137,3 +137,37 @@ export async function getDestinations(): Promise<Destination[]> {
     return [];
   }
 }
+
+export type WebsiteImages = {
+  homepageHero?: string;
+  homepageTeam?: string;
+  teamPage?: string;
+};
+
+type CosmicWebsiteImages = {
+  metadata?: {
+    homepage_hero?: CosmicImage;
+    homepage_team?: CosmicImage;
+    team_page?: CosmicImage;
+  };
+};
+
+export async function getWebsiteImages(): Promise<WebsiteImages> {
+  try {
+    const { objects } = await cosmic.objects
+      .find({ type: "website-images" })
+      .props("metadata")
+      .depth(1);
+
+    const images = (objects as CosmicWebsiteImages[])[0]?.metadata;
+
+    return {
+      homepageHero: images?.homepage_hero?.imgix_url,
+      homepageTeam: images?.homepage_team?.imgix_url,
+      teamPage: images?.team_page?.imgix_url,
+    };
+  } catch (error) {
+    console.error("Failed to fetch website images:", error);
+    return {};
+  }
+}
