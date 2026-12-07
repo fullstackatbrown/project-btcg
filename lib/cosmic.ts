@@ -34,6 +34,7 @@ type CosmicClient = {
 type CosmicMember = {
   title: string;
   metadata?: {
+    full_name?: string;
     section?: string | { value?: string };
     role?: string;
     class_year?: number | string;
