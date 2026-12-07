@@ -49,15 +49,15 @@ export default function Landing() {
       </section>
 
       <section className="px-6 pt-14 pb-16 lg:pt-[98px] lg:pb-[121px]">
-        <div className="mx-auto max-w-[887px]">
-          <p className="text-[28px] leading-9 font-semibold text-black md:text-[40px] md:leading-[50px] lg:text-5xl lg:leading-[60px]">
+        <div className="mx-auto w-4/5">
+          <p className="text-2xl leading-8 font-semibold text-black md:text-3xl md:leading-10 lg:text-[42px] lg:leading-[52px]">
             A student-run organization that prepares members for careers at the intersection of
             business and technology.
           </p>
-          <div className="mt-4 flex justify-end lg:-mt-[14px]">
+          <div className="mt-1 flex justify-end lg:-mt-[22px]">
             <Link
               href="/contact"
-              className="text-2xl leading-[60px] text-btcg-ink underline decoration-from-font underline-offset-auto hover:text-btcg-red"
+              className="text-lg leading-[60px] text-btcg-ink underline decoration-from-font underline-offset-auto hover:text-btcg-red lg:text-2xl"
             >
               learn more &gt;
             </Link>
