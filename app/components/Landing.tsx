@@ -45,14 +45,14 @@ export default async function Landing() {
         </div>
       </section>
 
-      <section className="px-6 pt-14 pb-16 lg:pt-[98px] lg:pb-[121px]">
+      <section className="px-6 pt-14 pb-16 lg:pt-[98px] lg:pb-[80px]">
         <div className="mx-auto w-4/5">
           <p className="text-2xl leading-8 font-semibold text-black md:text-3xl md:leading-10 lg:text-[42px] lg:leading-[52px]">
             A student-run organization that prepares members for careers at the intersection of
             business and technology.
           </p>
 
-          <div className="mt-1 flex justify-end lg:-mt-[22px]">
+          <div className="mt-4 flex justify-end lg:mt-6">
             <Link
               href="/contact"
               className="text-lg leading-[60px] text-btcg-ink underline decoration-from-font underline-offset-auto hover:text-btcg-red lg:text-2xl"
