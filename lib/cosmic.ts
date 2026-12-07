@@ -9,6 +9,7 @@ export const cosmic = createBucketClient({
 export type Client = {
   name: string;
   year?: number;
+  semester?: string;
   description?: string;
   image?: string; // project photo on the /clients page
   logo?: string; // logo on the home page
@@ -20,11 +21,13 @@ export async function getClients(): Promise<Client[]> {
     const { objects } = await cosmic.objects
       .find({ type: "clients" })
       .props("title,metadata")
+      .sort("order")
       .depth(1);
 
     return objects.map((o: any) => ({
       name: o.title,
       year: o.metadata?.year ? Number(o.metadata.year) : undefined,
+      semester: o.metadata?.semester || undefined,
       description: o.metadata?.description,
       image: o.metadata?.image?.imgix_url,
       logo: o.metadata?.client_logo?.imgix_url,
