@@ -30,7 +30,7 @@ export default function MailingList() {
     return (
         <section className="bg-white px-6 py-14 lg:px-24 lg:py-20">
             {/* TODO: check the exact red in Figma (Dev Mode). #a11d12 matches the header hover color. */}
-            <div className="mx-auto flex max-w-[1260px] flex-col gap-8 rounded-3xl bg-[#a11d12] px-6 py-10 lg:flex-row lg:items-center lg:justify-between lg:px-14 lg:py-12">
+            <div className="mx-auto flex w-4/5 max-w-[1260px] flex-col gap-8 rounded-3xl bg-[#a11d12] px-6 py-10 lg:flex-row lg:items-center lg:justify-between lg:px-14 lg:py-12">
                 <div className="max-w-md">
                     <p className="text-[11px] font-medium tracking-[0.2em] text-white/80 uppercase">
                         Get involved
