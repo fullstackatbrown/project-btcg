@@ -6,8 +6,8 @@ type GroupPhotoProps = {
 
 export default function GroupPhoto({ src }: GroupPhotoProps) {
   return (
-    <div className="relative aspect-[1212/852] w-full overflow-hidden bg-btcg-card">
-      {src ? (
+    <div className="relative h-[30vh] w-full overflow-hidden rounded-xl md:h-[40vh] lg:h-[45vh] lg:max-h-[450px]">
+      {src && (
         <Image
           src={src}
           alt="The BTCG team"
@@ -16,12 +16,8 @@ export default function GroupPhoto({ src }: GroupPhotoProps) {
           sizes="(min-width: 1260px) 1212px, calc(100vw - 48px)"
           loading="eager"
           fetchPriority="high"
-          className="object-cover"
+          className="object-cover object-[50%_55%]"
         />
-      ) : (
-        <p className="flex h-full items-center justify-center text-black">
-          Team photo unavailable
-        </p>
       )}
     </div>
   );
