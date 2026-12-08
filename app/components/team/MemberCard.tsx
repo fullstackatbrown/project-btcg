@@ -22,7 +22,7 @@ export default function MemberCard({ member }: MemberCardProps) {
             alt={`Headshot of ${name}`}
             fill
             sizes="(min-width: 1024px) 320px, (min-width: 640px) 45vw, 100vw"
-            className="object-cover"
+            className="object-cover object-[50%_20%]"
           />
         )}
 

@@ -12,32 +12,37 @@ export default function ClientCard({ client }: ClientCardProps) {
   const when = [semester, year].filter(Boolean).join(" ");
 
   return (
-    <article className="h-full rounded-xl bg-white p-6 lg:p-13 lg:pb-[83px]">
-      <div className="relative aspect-[420/294] w-full overflow-hidden lg:max-w-[420px] rounded-sm bg-btcg-image">
+    <article className="h-full rounded-xl bg-white p-5 lg:p-6">
+      <div className="relative aspect-[16/9] w-full overflow-hidden rounded-lg bg-btcg-image">
         {picture ? (
           <Image
             src={picture}
             alt={name}
             fill
-            sizes="(min-width: 1024px) 420px, 100vw"
-            className="object-contain p-6"
+            unoptimized
+            sizes="(min-width: 1024px) 340px, (min-width: 768px) 50vw, 100vw"
+            className="object-contain p-5"
           />
         ) : (
-          // No logo yet: show the name so the box isn't blank
-          <span className="absolute inset-0 flex items-center justify-center p-6 text-center text-3xl font-semibold text-btcg-brown lg:text-5xl">
+          <span className="absolute inset-0 flex items-center justify-center p-4 text-center text-xl font-semibold text-btcg-brown">
             {name}
           </span>
         )}
       </div>
-      <h2 className="mt-6 text-2xl font-bold wrap-break-word text-btcg-brown lg:mt-[52px] lg:text-[40px] lg:leading-tight">
+
+      <h2 className="mt-5 text-xl font-bold wrap-break-word text-btcg-brown lg:text-2xl lg:leading-tight">
         {name}
       </h2>
-      <p className="mt-2 text-lg text-btcg-year lg:mt-[19px] lg:text-[30px] lg:leading-10">
+
+      <p className="mt-2 text-base text-btcg-year lg:text-lg">
         {when}
       </p>
-      <p className="mt-1 max-w-[420px] text-base wrap-break-word text-black lg:mt-[9px] lg:text-lg lg:leading-7">
-        {description}
-      </p>
+
+      {description && (
+        <p className="mt-2 text-sm leading-6 wrap-break-word text-black lg:text-base">
+          {description}
+        </p>
+      )}
     </article>
   );
 }
